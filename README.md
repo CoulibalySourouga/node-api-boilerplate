@@ -1,3 +1,8 @@
+## Quick Start (CLI)
+
+```bash
+npx create-souro-api my-project
+```
 # 🚀 Node.js REST API Boilerplate
 
 A production-ready REST API starter built with **Node.js, Express, TypeScript, Prisma, PostgreSQL, JWT Auth & AI Integration**.
